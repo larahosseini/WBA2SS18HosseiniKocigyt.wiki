@@ -13,7 +13,7 @@ Nach einiger Zeit, wollte ich dann wissen, ob sie es wirklich durchziehen möcht
 
 
 
-###Irrwege
+### Irrwege
 
 Die Kommunikation in unserem Team ist leider fehlgeschlagen.
  Aus diesem Grund kam das Hauptsächliche problem zustande und das war Zeitdruck. Das Problem war, dass meine Kommilitonen viel zu spät gesagt hat das sie nicht mehr weiter machen möchte, ca. 3 Wochen vor der Abgabe. 
@@ -23,7 +23,7 @@ Des weiteren war ein Irrweg für mich in meinem Projekt, die Anwendungslogik und
 
 
 
-###Kritische Reflexion - Erreichen und Nicht- Erreichen in einem Fazit 
+### Kritische Reflexion - Erreichen und Nicht- Erreichen in einem Fazit 
 
 Ich denke am Anfang des Moduls ist einem nicht bewusst, wie groß der Arbeitsumfang ist. 
 Des weiteren spielt das Zeitmanagement eine große Rolle und es wurde unterschätzt. 
@@ -35,7 +35,7 @@ Meine Fazit aus dem Modul ist, ich habe es erreicht, nach den schwierigen Umstä
 
 
 
-###Arbeitsmatrix 
+### Arbeitsmatrix 
 
 |Aufgabe|Nilay Kociygit| Lara Hosseini|
 
