@@ -38,9 +38,7 @@ Meine Fazit aus dem Modul ist, ich habe es erreicht, nach den schwierigen Umstä
 ### Arbeitsmatrix 
 
 |Aufgabe|Nilay Kociygit| Lara Hosseini|
-
 |-----|-----|-----|
-
 |Projekt-Idee|50%|50%|
 |Programm-Code|0%|100%|
 |Dokumentation|0%|100%|
