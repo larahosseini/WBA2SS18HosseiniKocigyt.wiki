@@ -18,4 +18,4 @@ Im Modul "Web-basierte Anwendung 2: Verteilte Systeme" bestand zunächst ein Tea
 
 ### Projektbegründung 
 
-Jeder kennt doch dieses Gefühl, man kommt in eine unbekannte Großstadt und möchte am liebsten alle Informationen aufsaugen und so viel wie Möglich über die Stadt erfahren. Die interessantesten Sehenswürdigkeiten, die schönsten Parks und die belebtesten Straßen, verknüpft ist wie man dort hinkommt und es werden dir direkt die Wichtigsten Informationen geboten. So soll man schnell die Reize über eine Stadt kennenlernen.   
+Jeder kennt doch dieses Gefühl, man kommt in eine unbekannte Großstadt und möchte am liebsten alle Informationen aufsaugen und so viel wie möglich über die Stadt erfahren. Die interessantesten Sehenswürdigkeiten, die schönsten Parks und die belebtesten Straßen, wichtig ist wie man dort hinkommt. Es werden dir interaktiv die wichtigsten Informationen geboten. So soll man schnell die Reize über eine Stadt kennenlernen.   
