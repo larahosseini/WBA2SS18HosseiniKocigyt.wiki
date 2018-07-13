@@ -16,3 +16,12 @@
 |201 Created|Anfrage wurde erfolgreich bearbeitet, die angeforderte Ressource wurde erstellt| |400 Bad request|Die Anfrage-Nachricht war fehlerhaft aufgebaut|
 |404 Not found|Die angeforderte Ressource wurde nicht gefunden|
 |500 Internal Server Error| Dies ist ein "Sammel-Statuscode" für unerwartete Serverfehler|
+
+
+# Externer Webservice
+### Analyse SightsApi
+* **Ziel:** Entfernung wird berechnet vom Standard bis zum Ziel  
+* **Bereitstellung folgender Daten:** Entfernung in km 
+* **Funktionen:** Entfernung berechnen 
+ * **Zugrunde liegendes Datenmodell:** Json
+* **Sonstige Anmerkungen:** Keine
