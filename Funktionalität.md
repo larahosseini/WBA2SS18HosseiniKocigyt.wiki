@@ -1,0 +1,3 @@
+### Beschreibung der Funktionalität ggf. Anwendungslogik
+
+Die Funktionalität besteht darin, anhand des aktuellen Standorts des Nutzers, die nächst gelegenen Sehenswürdigkeiten von google Maps bereitgestellten Karte auszugeben. Zusätzlich werden dem Benutzer die Entfernungen zu diesen Sehenswürdigkeiten angezeigt. Bei Auswahl einer bestimmten Sehenswürdigkeit werden zusätzliche Informationen ausgegeben.  
