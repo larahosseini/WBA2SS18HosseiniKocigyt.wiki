@@ -6,7 +6,7 @@
 |/sights|POST|erstellt neue Sehenswürdigkeiten|application/json|application/json|CREATED 201 Bad request 400|
 |/sights/:id|GET|listet ein bestimmte Sehenswürdigkeit|application/json|application/json|OK 200 Not found 404|
 |/sights/:id|PUT|bearbeitet eine bestimmte Sehenswürdigkeit|application/json|application/json|OK 200 Not found 404|
-|/sights/:id|DELATE|löscht eine bestimmte Sehenswürdigkeit|application/json|application/json|CREATED 201 Bad request 400|
+|/sights/:id|DELETE|löscht eine bestimmte Sehenswürdigkeit|application/json|application/json|CREATED 201 Bad request 400|
 
 
 ### HTTP Statuscodes
